@@ -15,6 +15,7 @@ bun run check       # all three
 
 - Commits are authored by the repository owner only: `Choaterboater <280862039+Choaterboater@users.noreply.github.com>`. Check `git config user.name` before committing.
 - Never add `Co-Authored-By` lines, session links, or tool attribution to commits, pull requests, or comments.
+- Do not open or edit pull requests from a cloud session: its GitHub connection appends an attribution footer to every description. Push the branch and give the owner the compare link.
 
 ## Guardrails
 
