@@ -92,6 +92,8 @@ Four tools: `capture_baseline`, `verify_change`, `run_checks`, `undo_last`. The 
 }
 ```
 
+The Claude Code plugin also installs two hooks ([hooks/hooks.json](hooks/hooks.json)): the first code edit of a turn is refused until the host has loaded `lazy-senior-developer`, and a turn that edited code cannot end until `verify_change` has run after the last edit. Turn them off in `/hooks`, or with `disableAllHooks`.
+
 ## Approvals
 
 One broker, three outcomes (`allow`, `ask`, `deny`), three modes (`read-only`, `ask`, `auto`), three scopes (`once`, `session`, `project`).
