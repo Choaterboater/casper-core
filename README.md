@@ -28,6 +28,12 @@ bun link
 
 `bun link` puts `casper` and `casper-mcp` on your PATH.
 
+In Claude Code, one command installs the MCP server and both skills as a plugin. It needs `bun` on your PATH:
+
+```sh
+claude plugin install casper-core --marketplace Choaterboater/casper-core
+```
+
 ## Usage
 
 Capture the workspace before the change:

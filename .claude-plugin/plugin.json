@@ -1,0 +1,11 @@
+{
+  "name": "casper-core",
+  "version": "0.1.0",
+  "description": "An evidence gate: an agent asks casper-core to verify a change, and casper-core answers with evidence or refuses.",
+  "mcpServers": {
+    "casper-core": {
+      "command": "bun",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/src/mcp/server.ts"]
+    }
+  }
+}
