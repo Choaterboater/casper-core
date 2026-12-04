@@ -1,0 +1,5 @@
+{
+  "name": "casper-core",
+  "owner": { "name": "Choaterboater" },
+  "plugins": [{ "name": "casper-core", "source": "./" }]
+}
